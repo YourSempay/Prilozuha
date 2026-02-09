@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="AvaloniaApplication5/App.axaml" value="AvaloniaApplication5/AvaloniaApplication5.csproj" />
+        <entry key="AvaloniaApplication5/Views/Main.axaml" value="AvaloniaApplication5/AvaloniaApplication5.csproj" />
+        <entry key="AvaloniaApplication5/Views/MainWindow.axaml" value="AvaloniaApplication5/AvaloniaApplication5.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
